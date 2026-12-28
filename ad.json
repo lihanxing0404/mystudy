@@ -21,15 +21,7 @@
         },
 
 
-{
-            "key": "155资源",
-            "name": "155资源",
-            "type": 1,
-            "api": "https://155api.com/api.php/provide/vod/",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
+
         {
             "key": "滴滴资源",
             "name": "滴滴资源",
@@ -105,25 +97,7 @@
                 "AV解说"
             ]
         },
-        {
-            "key": "老鸭2",
-            "name": "老鸭",
-            "type": 1,
-            "api": "https://lbapi9.com/api.php/provide/vod/",
-            "playUrl": "json:https://player.77lehuo.com/aliplayer/?url=",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 0
-        },
-        {
-            "key": "lbapi9.com",
-            "name": "成5",
-            "type": 1,
-            "api": "https://lbapi9.com/api.php/provide/vod/",
-            "quickSearch": 0,
-            "searchable": 1,
-            "filterable": 1
-        },
+       
         {
             "key": "360",
             "name": "👑360采集",
